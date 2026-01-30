@@ -1,0 +1,379 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: white;
+    font-family: "work Sans", sans-serif;
+    background-color: #2b2b2b;
+}
+
+.header__container {
+    max-width: 1220px;
+    width: 100%;
+    border: 2px solid red;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: sticky;
+    top: 0;
+    background-color: #2b2b2b;
+    z-index: 999;
+}
+
+.container {
+    max-width: 1090px;
+    width: 100%;
+    border: 2px solid red;
+    margin: 0 auto;
+    padding: 0 20px;
+
+}
+
+header {
+    padding: 20px 0;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .menu {
+    display: none;
+
+
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+header .logo h1 {
+    font-size: 22px;
+    white-space: nowrap;
+}
+
+
+
+
+header ul {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+
+}
+
+
+
+
+button {
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 20px;
+    color: white;
+    background-color: #A259FF;
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+button:hover {
+    background-color: #9146f2;
+}
+
+button:active {
+    background-color: #893bee;
+}
+
+
+
+
+
+.dark {
+    background-color: #2b2b2b;
+    border: 2px solid #A259FF;
+}
+
+.dark:hover {
+    background-color: #2b2b2b;
+    box-shadow: 0 0 5px #893bee;
+}
+
+.dark:active {
+    background-color: #2b2b2b;
+    box-shadow: 0 0 7px #A259FF;
+
+
+}
+
+section {
+    padding: 80px 0;
+
+}
+
+header ul li a {
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    text-decoration: none;
+    position: relative;
+    transition: width 0.7s;
+    white-space: nowrap;
+
+}
+
+header ul li a::before {
+    transition: width 0.7s;
+    content: "";
+    width: 0px;
+    height: 4px;
+    background-color: #A259FF;
+    position: absolute;
+    bottom: -5px;
+}
+
+header ul li a:hover {
+    color: #b983ff;
+}
+
+header ul li a:hover:before {
+    content: "";
+    width: 100%;
+    height: 4px;
+    background-color: #A259FF;
+    position: absolute;
+    bottom: -5px;
+}
+
+
+.hero {
+    display: flex;
+    padding: 80px 0;
+    gap: 30px;
+}
+
+.hero__text h1 {
+    color: white;
+}
+
+.hero .hero__text {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: start;
+}
+
+.hero .hero__img {
+    width: 50%;
+}
+
+
+
+.hero .hero__img img {
+    width: 100%;
+}
+
+.hero .hero__text h1 {
+    font-size: 67px;
+    font-weight: 600;
+}
+
+.hero .hero__text p {
+    font-size: 22px;
+    font-weight: 400;
+    padding-right: 50px;
+    line-height: 160%;
+    letter-spacing: 2px;
+
+
+}
+
+.hero .hero__text .additional__info {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.hero .hero__text .additional__info .info h2 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.hero .hero__text .additional__info .info p {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 160%;
+    white-space: nowrap;
+}
+
+.treding__collection h1 {
+    font-size: 38px;
+    font-weight: 600;
+    line-height: 120%;
+}
+
+.treding__collection > p {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 160%;
+}
+
+.treding__collection .collection__cards {
+    margin: 60px;
+    display: flex;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.treding__collection .collection__cards .card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.treding__collection .collection__cards .card img:first-child {
+    width: 100%;
+}
+
+.treding__collection .collection__cards .card .frame {
+    height: 100px;
+    display: grid;
+    gap: 15px;
+    align-content: center;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 5px 0;
+}
+
+.treding__collection .collection__cards .card .frame img {
+    width: 100%;
+    height: 100%;
+}
+
+.treding__collection .collection__cards .card .frame div {
+    width: 100%;
+    height: 100%;
+    background-color: #A259FF;
+    border-radius: 20px;
+    display: grid;
+    place-content: center;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.treding__collection .collection__cards .card h2 {
+    font-size: 22px;
+ font-weight: 600;
+ line-height: 140%;
+}
+
+.treding__collection .collection__cards .card div:last-child {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.treding__collection .collection__cards .card div:last-child img {
+    width: 24px;
+}
+
+.treding__collection .collection__cards .card div:last-child span {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 140%;
+}
+
+
+
+.top__creators .section__headline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  gap: 100px;
+}
+
+.top__creators .section__headline h1 {
+    font-size: 38px;
+    font-weight: 600;
+    line-height: 120%;
+}
+
+.top__creators .section__headline p {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 160%;
+}
+
+.top__creators .artist__cards {
+    margin-top: 60px;
+    gap: 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+
+.top__creators .artist__cards .card {
+    width: 100%;
+    background-color: #3B3B3B;
+    padding: 20px;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    position: relative;
+    transition: 0.4s;
+}
+
+.top__creators .artist__cards .card:hover {
+    cursor: pointer;
+    transform: scale(1.02);
+}
+
+
+.top__creators .artist__cards .card img {
+    margin-bottom: 15px;
+}
+
+.top__creators .artist__cards .card h3 {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 140%;
+}
+
+.top__creators .artist__cards .card p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 140%;
+    color: #858584;
+}
+
+.top__creators .artist__cards .card p span {
+    color: white;
+}
+
+.top__creators .artist__cards .card .ranking__number {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #2B2B2B;
+    display: grid;
+    place-content: center;
+    font-size: 16px;
+    font-weight: 400;
+    color: #858584;
+    position: absolute;
+    left: 20px;
+    top: 20px;
+}
