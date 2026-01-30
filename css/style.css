@@ -299,7 +299,7 @@ header ul li a:hover:before {
     display: flex;
     align-items: center;
     justify-content: space-between;
-  gap: 100px;
+    gap: 100px;
 }
 
 .top__creators .section__headline h1 {
